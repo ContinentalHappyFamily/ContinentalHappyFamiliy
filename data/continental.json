@@ -190,7 +190,19 @@
             "cristina-a"
           ],
           "created": "2026-12-05T21:30:57.552Z",
-          "rounds": []
+          "rounds": [
+            {
+              "n": 1,
+              "scores": {
+                "joan": 0,
+                "albert": 7,
+                "ricard": 4,
+                "cristina-l": 7
+              },
+              "by": "ricard",
+              "at": "2026-12-05T21:36:27.046Z"
+            }
+          ]
         }
       ]
     }
