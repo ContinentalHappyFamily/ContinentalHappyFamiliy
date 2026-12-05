@@ -163,6 +163,36 @@
           ]
         }
       ]
+    },
+    {
+      "id": "mxaxfvyo3xow",
+      "date": "2026-12-05",
+      "players": [
+        "joan",
+        "albert",
+        "ricard",
+        "cristina-l"
+      ],
+      "created": "2026-12-05T21:30:57.552Z",
+      "createdBy": "ricard",
+      "games": [
+        {
+          "id": "mxaxfvyoth73",
+          "number": 1,
+          "players": [
+            "joan",
+            "albert",
+            "ricard",
+            "cristina-l"
+          ],
+          "absent": [
+            "merce",
+            "cristina-a"
+          ],
+          "created": "2026-12-05T21:30:57.552Z",
+          "rounds": []
+        }
+      ]
     }
   ]
 }
