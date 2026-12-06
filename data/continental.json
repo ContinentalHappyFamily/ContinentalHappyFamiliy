@@ -276,6 +276,37 @@
           }
         }
       ]
+    },
+    {
+      "id": "mxc6ghjvpetw",
+      "date": "2026-12-06",
+      "players": [
+        "joan",
+        "merce",
+        "albert",
+        "ricard",
+        "cristina-l"
+      ],
+      "created": "2026-12-06T18:31:08.251Z",
+      "createdBy": "joan",
+      "games": [
+        {
+          "id": "mxc6ghjvm4im",
+          "number": 1,
+          "players": [
+            "joan",
+            "merce",
+            "albert",
+            "ricard",
+            "cristina-l"
+          ],
+          "absent": [
+            "cristina-a"
+          ],
+          "created": "2026-12-06T18:31:08.251Z",
+          "rounds": []
+        }
+      ]
     }
   ]
 }
